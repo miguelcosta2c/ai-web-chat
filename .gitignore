@@ -30,3 +30,6 @@ wheels/
 .pyrightcodestyle
 .mypy_cache/
 .pytest_cache/
+
+# vscode
+.vscode/
